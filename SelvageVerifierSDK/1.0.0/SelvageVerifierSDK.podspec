@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
   s.author           = { 'Selvage' => 'contact@zk.me' }
   
   s.source           = { 
-    :http => 'https://github.com/zkMeLabs/zktls-verifier-ios-sdk/releases/download/v1.0.0/zkTLSVerifierSDK-v1.0.0.zip',
+    :http => 'https://github.com/zkMeLabs/zktls-verifier-ios-sdk/releases/download/v1.0.0/SelvageVerifierSDK-1.0.0.zip',
     :type => 'zip'
   }
 
